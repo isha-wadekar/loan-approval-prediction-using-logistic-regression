@@ -1,0 +1,2 @@
+- Designed a logistic regression model to forecast loan approval status, incorporating key variables like applicant/co-applicant income, employment type, loan amount and loan term 
+- Preprocessed data using Simple Imputation for missing values and transforming categorical variables via One Hot and Ordinal Encoding
